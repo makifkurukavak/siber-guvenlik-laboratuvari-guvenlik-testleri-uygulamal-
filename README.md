@@ -23,4 +23,5 @@
 <img width="1600" height="859" alt="WhatsApp Image 2026-12-01 at 15 02 46 (8)" src="https://github.com/user-attachments/assets/adc8c683-a1d1-4f22-b954-3936e858cd41" />
 <img width="1600" height="856" alt="WhatsApp Image 2026-12-01 at 15 02 46 (7)" src="https://github.com/user-attachments/assets/dcd0b1d7-fbd2-4285-8498-0bde2b20b644" />
 <img width="1600" height="862" alt="WhatsApp Image 2026-12-01 at 15 02 46 (6)" src="https://github.com/user-attachments/assets/da59274c-2c10-4037-9983-dfda0eb07947" />
+<img width="1919" height="786" alt="Ekran görüntüsü 2026-12-01 145450" src="https://github.com/user-attachments/assets/451655a0-0d5d-4bc4-8fa3-d8378c662c5d" />
 
